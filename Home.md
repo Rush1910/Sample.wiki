@@ -12,3 +12,8 @@ Edith Cooper!
 ![image-removebg-preview (3)](https://github.com/Rush1910/Sample/assets/121183085/35afc9a9-04a4-4385-b5ba-9d79417fb943)
 Footer!
 ![FOOTER](https://github.com/Rush1910/Sample/assets/121183085/dfefbc29-e4a1-4ce2-b001-c20ec9db9684)
+
+
+![banner](https://github.com/Rush1910/Sample/assets/121183085/4a8b8d6c-154f-4c20-a434-2b2aad20a94f)
+![mid img](https://github.com/Rush1910/Sample/assets/121183085/641e1fa2-6806-4452-87e4-9fd7a3747130)
+![New Project](https://github.com/Rush1910/Sample/assets/121183085/5a60cfee-16f1-48d1-a7e6-64dd88b981f8)
