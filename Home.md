@@ -15,5 +15,5 @@ Footer!
 
 
 ![banner](https://github.com/Rush1910/Sample/assets/121183085/4a8b8d6c-154f-4c20-a434-2b2aad20a94f)
-![mid img](https://github.com/Rush1910/Sample/assets/121183085/641e1fa2-6806-4452-87e4-9fd7a3747130)
+![mid](https://github.com/Rush1910/Sample/assets/121183085/fbd29c92-d9b5-49ed-a450-73750361d586)
 ![New Project](https://github.com/Rush1910/Sample/assets/121183085/5a60cfee-16f1-48d1-a7e6-64dd88b981f8)
