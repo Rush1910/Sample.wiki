@@ -23,3 +23,5 @@ Footer!
 ![logo 3](https://github.com/Rush1910/Sample/assets/121183085/9b8f2b24-f095-4729-a21c-80c606b8909e)
 ![Boston mid](https://github.com/Rush1910/Sample/assets/121183085/868f8482-c1f5-4f1e-ab20-582eb25c4570)
 ![mj mid](https://github.com/Rush1910/Sample/assets/121183085/e94a14e8-84bd-4d9f-b028-076830562420)
+
+![Kathryn Vannelli](https://github.com/Rush1910/Sample/assets/121183085/09fcee76-8beb-4bc9-9633-7215c39b004c)
